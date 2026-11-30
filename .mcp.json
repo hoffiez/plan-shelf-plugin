@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plan-shelf": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/plan-shelf",
+      "args": ["--mcp"]
+    }
+  }
+}

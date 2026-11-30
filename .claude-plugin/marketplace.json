@@ -1,0 +1,8 @@
+{
+  "name": "plan-shelf",
+  "owner": { "name": "Plan Shelf", "url": "https://planshelf.app" },
+  "description": "Plan Shelf for Claude Code",
+  "plugins": [
+    { "name": "plan-shelf", "source": "./", "category": "productivity" }
+  ]
+}

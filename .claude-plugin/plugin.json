@@ -1,0 +1,24 @@
+{
+  "name": "plan-shelf",
+  "displayName": "Plan Shelf",
+  "version": "1.0.0",
+  "description": "Connects Claude Code to Plan Shelf, a checklist on your Mac that holds the plan you work through with the agent: the agent reads the plan, marks steps in progress and done, suggests tasks and leaves a short note when it stops. Needs the free Plan Shelf app for macOS.",
+  "author": {
+    "name": "Plan Shelf",
+    "url": "https://planshelf.app"
+  },
+  "homepage": "https://planshelf.app/r/claude-plugin",
+  "repository": "https://github.com/hoffiez/plan-shelf-plugin",
+  "license": "MIT",
+  "keywords": [
+    "plan",
+    "checklist",
+    "tasks",
+    "todo",
+    "macos",
+    "progress"
+  ],
+  "network": {
+    "hosts": []
+  }
+}
