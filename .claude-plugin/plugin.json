@@ -17,8 +17,5 @@
     "todo",
     "macos",
     "progress"
-  ],
-  "network": {
-    "hosts": []
-  }
+  ]
 }
